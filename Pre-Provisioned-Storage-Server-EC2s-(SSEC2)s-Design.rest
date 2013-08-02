@@ -38,4 +38,8 @@ How To Make and AMI From an EC2
 
 (10) select "Create AMI"
 
-(11)  
+(11) I set: AMI Name = 'SSEC2_template'
+
+(12) I set: AMI Description = 'Infrastructure for S4'
+
+(13) set by AWS:Root Device Type = 'ebs'
