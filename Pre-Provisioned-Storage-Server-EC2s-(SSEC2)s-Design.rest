@@ -13,9 +13,4 @@ Process
 How To Make and AMI From an EC2
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-``http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/ApiReference-cmd-CreateImage.html``
-
- OR
-
-``http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami-ebs.html``
-
+``http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Tutorial_CreateImage.html``
