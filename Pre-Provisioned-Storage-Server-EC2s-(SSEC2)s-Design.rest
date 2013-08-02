@@ -9,3 +9,10 @@ Process
  (1)   everything in the tahoe storage server directory, and subdirectories.  (This is more than is necessary, but it is a nice unit to generate denovo upon signup.
 
   Once we've got that EC2, we'll learn how to make an AMI out of it.
+
+How To Make and AMI From an EC2
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/ApiReference-cmd-CreateImage.html``
+ OR
+``http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami.html``
