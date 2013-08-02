@@ -1,3 +1,11 @@
 Motivation
 ----------
 
+Process
+-------
+
+  First we'll launch an SSEC2 in the same way we've been doing.   This will give us an updated, dist-upgraded, custom-software-installed EC2. 
+  Second we'll remove data that is specific to a User account:
+ (1)   everything in the tahoe storage server directory, and subdirectories.  (This is more than is necessary, but it is a nice unit to generate denovo upon signup.
+
+  Once we've got that EC2, we'll learn how to make an AMI out of it.
