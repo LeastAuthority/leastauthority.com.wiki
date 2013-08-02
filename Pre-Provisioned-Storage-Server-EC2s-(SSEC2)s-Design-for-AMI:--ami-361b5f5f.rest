@@ -26,7 +26,7 @@ How To Make and AMI From an EC2
 
 (4) update and upgrade <-- this should change nothing since the EC2 was just 'launched' which includes update/grade
 
-(5) rm -rf /home/customer/storageserver
+(5) rm -rf /home/customer/storageserver /home/customer/introducer
 
 (6) close the ssh session
 
@@ -47,4 +47,4 @@ How To Make and AMI From an EC2
 Result
 ------
 
-``ami-aa185cc3``
+``ami-361b5f5f``
