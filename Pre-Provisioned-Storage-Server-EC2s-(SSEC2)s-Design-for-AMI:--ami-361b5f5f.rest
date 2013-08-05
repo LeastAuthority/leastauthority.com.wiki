@@ -10,8 +10,8 @@ Process
 
   Once we've got that EC2, we'll learn how to make an AMI out of it.
 
-How To Make and AMI From an EC2
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+How To Make and AMI From an EC2 (With the console)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ``http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Tutorial_CreateImage.html``
 
@@ -48,3 +48,8 @@ Result
 ------
 
 ``ami-361b5f5f``
+
+How To Make and AMI From an EC2 (Via the API)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+``http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami-ebs.html``
