@@ -42,7 +42,7 @@ These instructions can be used for either a production product or a testing prod
 31. Start editing the ``lae_automation_config.json`` file.
 32. Delete any products that should not exist.
 33. Create entries for new products in the "products" list (remember that JSON does not allow trailing commas in lists):
-```
+```json
     { "full_name":     "<Product full name>",
       "product_code":  "<Product Code>",
       "product_token": "<long ProductToken>",
@@ -57,7 +57,7 @@ These instructions can be used for either a production product or a testing prod
 37. Start editing the ``lae_site_config.json`` file.
 38. Delete any products that should not exist.
 39. Create entries for new products in the "products" list (remember that JSON does not allow trailing commas in lists):
-```
+```json
     { "short_name":    "<Product short name>",
       "full_name":     "<Product full name as displayed to users>",
       "listed":        "true",
