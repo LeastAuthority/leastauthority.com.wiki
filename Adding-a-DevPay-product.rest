@@ -69,11 +69,11 @@ These instructions can be used for either a production product or a testing prod
 40. Save the file.
 41. Test that it is valid using ``python sanity_check.py lae_site_config.json``. This should not raise an exception, and should print equivalent JSON that includes the product you just added.
 42. Commit your changes in ``git``.
-43. Do ``git push origin``*branch_name*.
+43. Do ``git push origin`` *branch_name*.
 44. Log in to ``website@leastauthority.com`` (production) or ``website@phi.leastauthority.com`` (testing).
 45. Do ``cd secret_config``.
 46. Do ``git branch`` to check you are on the master branch.
-47. Do ``git pull --ff-only . <branch name>``.
+47. Do ``git pull --ff-only .`` *branch name*.
 48. Do ``../leastauthority.com/runsite.sh``.
 49. Check that the site (https://leastauthority.com/ or https://phi.leastauthority.com/) is still up.
 50. If not, revert using ``git reset --hard HEAD@{1}``, restart the site using ``../leastauthority.com/runsite.sh``, and investigate the log (``tail --lines=100 ../site.out``). Then log out, fix the problem and repeat from step 41.
