@@ -13,7 +13,7 @@ These instructions can be used for either a production product or a testing prod
 8.  Put in Product Redirect URL = ``https://LeastAuthority.com/devpay-complete``. (Hint: you can "View Product Details" on an extant product to see the current values of these things, in order to emulate them.)
 9.  Insert Terms and Conditions.
 10. Insert Contact email address = ``zooko@LeastAuthority.com``. (Hm, it would be better if we had a different email address for that purpose...)
-11. Insert Contact telephone number = ''Zooko's home phone number''.
+11. Insert Contact telephone number = *Zooko's home phone number*.
 12. Insert Email address for customer inquiries = ``support@LeastAuthority.com``.
 13. Click "Continue".
 14. Click the "S3" checkbox and click "Continue".
@@ -30,9 +30,11 @@ These instructions can be used for either a production product or a testing prod
 25. Review and click "Register product".
 26. Wait for the product to get auto-approved and appear on the list with a product ID.
 27. Collect the following information from the View Product Details page:
+
     * The Product Code (8 hex digits). Do not confuse this with the ``offeringCode`` in the Purchase URL.
     * The long ProductToken, starting with ``{ProductToken}``.
     * The (https) Purchase URL.
+
 28. Edit the Product Name and Product Description and replace the XXXXXXXX placeholder with the Product Code.
 29. Get an up-to-date copy of the production secret_config repo.
 30. Determine the branch you want to modify, typically ``production_secrets`` or ``testing_secrets``, and make sure you are on that branch.
@@ -47,10 +49,11 @@ These instructions can be used for either a production product or a testing prod
       "instance_size": "t1.micro"
     }
 ```
+
 34. Save the file.
 35. Test that it is valid using ``python sanity_check.py lae_automation_config.json``. This should not raise an exception, and should print equivalent JSON that includes the product you just added.
 36. Find or make up a "short name" for the product. This should be the value of the ``ProductName`` field passed in the sign up form, typically in ``lae_site/templates/_signup_for_*.html``.
-37. Start editing the lae_site_config.json file.
+37. Start editing the ``lae_site_config.json`` file.
 38. Delete any products that should not exist.
 39. Create entries for new products in the "products" list (remember that JSON does not allow trailing commas in lists):
 ```
@@ -61,11 +64,11 @@ These instructions can be used for either a production product or a testing prod
       "product_code":  "<Product Code>"
     }
 ```
+
 40. Save the file.
-41. Test that it is valid using ``python sanity_check.py lae_site_config.json``.
-    This should not raise an exception, and should print equivalent JSON that includes the product you just added.
+41. Test that it is valid using ``python sanity_check.py lae_site_config.json``. This should not raise an exception, and should print equivalent JSON that includes the product you just added.
 42. Commit your changes in ``git``.
-43. Do ``git push origin <branch name>``.
+43. Do ``git push origin``*branch_name*.
 44. Log in to ``website@leastauthority.com`` (production) or ``website@phi.leastauthority.com`` (testing).
 45. Do ``cd secret_config``.
 46. Do ``git branch`` to check you are on the master branch.
