@@ -43,8 +43,8 @@ Errorless Unlike Python Example::
 
 This does *not* generate an error, where the Python analog does.
 
-The Upshot
-----------
+Conclusion Regarding Function Definition
+----------------------------------------
 
 Because of the above nejucomo and zancas agree on the following convention:
 
@@ -79,7 +79,7 @@ An example::
 end
 (Also I'm pretty sure it depends on browser and version.)
 
-The Upshot
-----------
+Conclusion Regarding JS Definition Location
+-------------------------------------------
 
  All js is defined in its own .js file, i.e. there is no inline js included in html documents.
