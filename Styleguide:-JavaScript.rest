@@ -5,7 +5,7 @@ We have [[a jasmine framework for demonstrating the rationale behind our coding 
 Function Definition
 ===================
 
-JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
+JS, processes each  block individually.  Processing consists of 3 steps:
 
  (1) Parsing, 
  (2) _named_ function resolution,
