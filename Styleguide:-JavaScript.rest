@@ -1,7 +1,7 @@
 Zancas is using "[[The Tangled Web|http://shop.oreilly.com/product/9781593273880.do]]" to inform ver understanding:
 
-How Functions Are Defined
-=========================
+Function Definition
+===================
 
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
@@ -46,8 +46,8 @@ Errorless Unlike Python Example::
 
 This does *not* generate an error, where the Python analog does.
 
-Conclusion Regarding Function Definition
-----------------------------------------
+Function Definition Conclusion
+------------------------------
 
 Because of the above nejucomo and zancas agree on the following convention:
 
@@ -55,8 +55,8 @@ Because of the above nejucomo and zancas agree on the following convention:
 
    ``var foo = function (argexample) {... body ...};``
 
-Where JavaScript Lives
-======================
+JavaScript Location
+===================
 
 nejucomo::
 
@@ -82,7 +82,7 @@ An example::
 end
 (Also I'm pretty sure it depends on browser and version.)
 
-Conclusion Regarding JS Definition Location
--------------------------------------------
+JavaScript Location Conclusion
+------------------------------
 
  All js is defined in its own .js file, i.e. there is no inline js included in html documents.
