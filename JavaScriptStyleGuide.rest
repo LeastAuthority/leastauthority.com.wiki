@@ -7,7 +7,7 @@ Function Definition
 
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
- (1) Parsing, 
+ (1) Parsing,
  (2) _named_ function resolution,
  (3) execution.
 
@@ -24,7 +24,7 @@ Error Example::
     </script>
  </html>
 
-The above throws: ``"TypeError: f is not a function"``  
+The above throws: ``"TypeError: f is not a function"``
 This is Python-like.  Python generates a ``NameError`` in an analogous case.
 
 Errorless Python-like Example::
@@ -63,10 +63,10 @@ JavaScript Location
 nejucomo::
 
   I have one somewhat strong opinion which neglects "big scalable low latency website concerns".
-  That is: Never put any javascript source code anywhere inside any html ever.  Instead *always* 
-  do <script src="./path/to/file.js"></script> and always put javascript inside .js files.  
-  (I don't think the examples you pasted had anything to do with html, so the html tags don't 
-  add any useful information AFAIK.)  This is another case of simplification.  For example, in 
+  That is: Never put any javascript source code anywhere inside any html ever.  Instead *always*
+  do <script src="./path/to/file.js"></script> and always put javascript inside .js files.
+  (I don't think the examples you pasted had anything to do with html, so the html tags don't
+  add any useful information AFAIK.)  This is another case of simplification.  For example, in
   a .js file, I know with ~97% confidence that this is a syntax error:
 
   ``alert(&quot;Hi there");``
@@ -87,4 +87,4 @@ end
 JavaScript Location Conclusion
 ------------------------------
 
- All js is defined in its own .js file, i.e. there is no inline js included in html documents.
+All js is defined in its own .js file, i.e. there is no inline js included in html documents.
