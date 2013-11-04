@@ -11,9 +11,9 @@ Function Definition
 
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
- #. Parsing,
- #. _named_ function resolution,
- #. execution.
+#. Parsing,
+#. _named_ function resolution,
+#. execution.
 
 Interestingly _variable_ registration occurs _during_ execution.
 
@@ -57,9 +57,9 @@ Function Definition Conclusion
 
 Because of the above nejucomo and zancas agree on the following convention:
 
-  All functions are anonymous functions assigned to named variables e.g.
+All functions are anonymous functions assigned to named variables e.g::
 
-   ``var foo = function (argexample) {... body ...};``
+  var foo = function (argexample) {... body ...};
 
 JavaScript Location
 ===================
@@ -85,7 +85,6 @@ An example::
     </script>
  </html>
 
-end
 (Also I'm pretty sure it depends on browser and version.)
 
 JavaScript Location Conclusion
