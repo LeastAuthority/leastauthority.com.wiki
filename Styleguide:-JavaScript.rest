@@ -43,6 +43,9 @@ Errorless Unlike Python Example::
 
 This does *not* generate an error, where the Python analog does.
 
+The Upshot
+----------
+
 Because of the above nejucomo and zancas agree on the following convention:
 
   All functions are anonymous functions assigned to named variables e.g.
@@ -75,3 +78,8 @@ An example::
 
 end
 (Also I'm pretty sure it depends on browser and version.)
+
+The Upshot
+----------
+
+ All js is defined in its own .js file, i.e. there is no inline js included in html documents.
