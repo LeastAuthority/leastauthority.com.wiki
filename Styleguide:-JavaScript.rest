@@ -1,5 +1,8 @@
 Zancas is using "[[The Tangled Web|http://shop.oreilly.com/product/9781593273880.do]]" to inform ver understanding:
 
+How Functions Are Defined
+=========================
+
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
  (1) Parsing, 
