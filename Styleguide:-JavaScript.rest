@@ -1,5 +1,7 @@
 Zancas is using "[[The Tangled Web|http://shop.oreilly.com/product/9781593273880.do]]" to inform ver understanding:
 
+We have [[a jasmine framework for demonstrating the rationale behind our coding conventions|https://github.com/LeastAuthority/leastauthority.com/commit/aff5ceb01af0e058d90d7581e82d5e31c8828949]].
+
 Function Definition
 ===================
 
