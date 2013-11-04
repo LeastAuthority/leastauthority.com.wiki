@@ -10,7 +10,7 @@ Interestingly _variable_ registration occurs _during_ execution.
 
 The upshot is that, depending on how you refer to a function, it may or-may-not be defined at execution time:
 
-::
+Error Example::
 
  <html>
     <script>
@@ -19,26 +19,29 @@ The upshot is that, depending on how you refer to a function, it may or-may-not 
     </script>
  </html>
 
-This --^ gives a: "TypeError: f is not a function"  (Python-like [NameError in Python])
+The above throws: ``"TypeError: f is not a function"``  
+This is Python-like.  Python generates a ``NameError`` in an analogous case.
 
-<html>
-   <script>
-      var f = function () {alert("executed");};
-      f();
-   </script>
-</html>
+No Error::
 
-No error -^. (Python-like)
+ <html>
+    <script>
+       var f = function () {alert("executed");};
+       f();
+    </script>
+ </html>
 
-<html>
-   <script>
-      f();
-      function f () {alert("executed");};
-   </script>
-</html>
 
-No error --^  (against Python-derived expectations)
+Errorless Example::
 
+ <html>
+    <script>
+       f();
+       function f () {alert("executed");};
+    </script>
+ </html>
+
+This does *not* generate error, where the Python analog does.
 
 So what's the right policy in this case?   My first impulse the following:
 
