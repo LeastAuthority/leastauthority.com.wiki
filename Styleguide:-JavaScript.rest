@@ -1,4 +1,4 @@
-I'm using "[[The Tangled Web|http://shop.oreilly.com/product/9781593273880.do]]" to inform my understanding:
+Zancas is using "[[The Tangled Web|http://shop.oreilly.com/product/9781593273880.do]]" to inform ver understanding:
 
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
@@ -52,11 +52,12 @@ Because of the above nejucomo and zancas agree on the following convention:
 Where JavaScript Lives
 ======================
 
-I have one somewhat strong opinion which neglects "big scalable low latency website concerns".  That is: Never put any javascript source code anywhere inside any html ever.  Instead *always* do <script src="./path/to/file.js"></script> and always put javascript inside .js files.  (I don't think the examples you pasted had anything to do with html, so the html tags don't add any useful information AFAIK.)  This is another case of simplification.  For example, in a .js file, I know with ~97% confidence that this is a syntax error:
+nejucomo::
+  I have one somewhat strong opinion which neglects "big scalable low latency website concerns".  That is: Never put any javascript source code anywhere inside any html ever.  Instead *always* do <script src="./path/to/file.js"></script> and always put javascript inside .js files.  (I don't think the examples you pasted had anything to do with html, so the html tags don't add any useful information AFAIK.)  This is another case of simplification.  For example, in a .js file, I know with ~97% confidence that this is a syntax error:
 
-alert(&quot;Hi there");
+  alert(&quot;Hi there");
 
--but in an html file I give it 50/50 odds that this is *not* a syntax error:
+  -but in an html file I give it 50/50 odds that this is *not* a syntax error:
 
 An example::
 
