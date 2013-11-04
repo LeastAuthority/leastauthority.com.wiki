@@ -22,7 +22,7 @@ Error Example::
 The above throws: ``"TypeError: f is not a function"``  
 This is Python-like.  Python generates a ``NameError`` in an analogous case.
 
-No Error::
+Errorless Python-like Example::
 
  <html>
     <script>
@@ -32,7 +32,7 @@ No Error::
  </html>
 
 
-Errorless Example::
+Errorless Unlike Python Example::
 
  <html>
     <script>
