@@ -1,0 +1,89 @@
+    On Fri, Nov 1, 2013 at 12:57 PM, Zancas Dearana <zancas@leastauthority.com> wrote:
+
+        Problem:   Nowadays we're writing some JS.  How should our JS generally look?
+        Solution:   Have styles, protocols, we all know.
+        Preamble:
+          I anticipate migrating/editing this thread to an appropriate location within the LeastAuthoritarians or LeastAuthority.com repositories once I receive a consensed-upon indication of where the right location for it is.  (and/or combining it with extant protocols)
+
+        My proposal for a good resting place is:
+
+        "https://github.com/LeastAuthority/leastauthority.com/wiki/styleguides/js"
+
+
++1
+ 
+
+        I propose that it is place within "LeastAuthority.com" vice "LeastAuthoritarians" for 2 reasons:
+
+        (1) leastauthority.com is (more) public
+        (2) it's more specific, therefore we can have generalizations/variants for other projects within LeastAuthoritarians that take the form:  "The style for the JS in this project is LeastAuthority.com-style +/- these points."
+
+
++1
+ 
+
+        Some Specific Content (Inspired by "The Tangled Web"):
+
+        JS, processing follows a <script>-block-by-block processing model in which each block undergoes:
+
+        Parsing, _named_ function resolution, and execution.
+
+        Interestingly _variable_ registration occurs _during_ execution.
+
+        The upshot is that, depending on how you refer to a function, it may or-may-not be defined at execution time:
+
+        <html>
+          <script>
+            f();
+            var f = function () {alert("executed");};
+          </script>
+        </html>
+
+        This --^ gives a: "TypeError: f is not a function"  (Python-like [NameError in Python])
+
+        <html>
+          <script>
+            var f = function () {alert("executed");};
+            f();
+          </script>
+        </html>
+
+        No error -^. (Python-like)
+
+        <html>
+          <script>
+            f();
+            function f () {alert("executed");};
+          </script>
+        </html>
+
+        No error --^  (against Python-derived expectations)
+
+
+        So what's the right policy in this case?   My first impulse the following:
+
+        All functions are anonymous and assigned to a variable, in the "var myFunction = function () {};" style because this constrains the code to (A) enforces "definition-before-execution" within a block which seems more readable to me.; (B) matches Python-style which is a nice traditional reference frame.
+
+
++1 - I prefer that convention also, for similar reasons.  It doesn't actually allow us to *ignore* the other behavior since third party code might use it, but instead of knowing the ins-and-outs completely we can have an "unresolved" place-holder in our brains that says "function-foo statements are weird somehow so if I ever see one I may need to look up the specifics".
+ 
+For our own code though, I prefer to be consistent and I already know (mostly?) how "var" works, so I just use that.
+
+
+
+        Buu---uhhttt...   I dunno' about other issues...   so, opinions?
+
+
+I have one somewhat strong opinion which neglects "big scalable low latency website concerns".  That is: Never put any javascript source code anywhere inside any html ever.  Instead *always* do <script src="./path/to/file.js"></script> and always put javascript inside .js files.  (I don't think the examples you pasted had anything to do with html, so the html tags don't add any useful information AFAIK.)  This is another case of simplification.  For example, in a .js file, I know with ~97% confidence that this is a syntax error:
+
+alert(&quot;Hi there");
+
+-but in an html file I give it 50/50 odds that this is *not* a syntax error:
+
+<html>
+<script>
+alert(&quot;Hi there");
+</script>
+</html>
+
+(Also I'm pretty sure it depends on browser and version.)
