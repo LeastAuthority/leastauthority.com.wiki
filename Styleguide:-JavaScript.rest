@@ -11,6 +11,7 @@ Interestingly _variable_ registration occurs _during_ execution.
 The upshot is that, depending on how you refer to a function, it may or-may-not be defined at execution time:
 
 ::
+
  <html>
     <script>
        f();
