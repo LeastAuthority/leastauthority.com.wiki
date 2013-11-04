@@ -1,15 +1,19 @@
-Zancas is using "[[The Tangled Web|http://nostarch.com/tangledweb.htm]]" to inform ver understanding:
+Zancas is using `The Tangled Web`_ to inform ver understanding:
 
-We have [[a jasmine framework for demonstrating the rationale behind our coding conventions|https://github.com/LeastAuthority/leastauthority.com/commit/aff5ceb01af0e058d90d7581e82d5e31c8828949]].
+.. _`The Tangled Web`: http://nostarch.com/tangledweb.htm
+
+We have `a jasmine framework for demonstrating the rationale behind our coding conventions`_
+
+_`a jasmine framework for demonstrating the rationale behind our coding conventions`: https://github.com/LeastAuthority/leastauthority.com/commit/aff5ceb01af0e058d90d7581e82d5e31c8828949
 
 Function Definition
 ===================
 
 JS, processes each ``<script>`` block individually.  Processing consists of 3 steps:
 
- (1) Parsing,
- (2) _named_ function resolution,
- (3) execution.
+ #. Parsing,
+ #. _named_ function resolution,
+ #. execution.
 
 Interestingly _variable_ registration occurs _during_ execution.
 
