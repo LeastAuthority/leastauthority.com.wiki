@@ -1,68 +1,43 @@
-    On Fri, Nov 1, 2013 at 12:57 PM, Zancas Dearana <zancas@leastauthority.com> wrote:
+Some Specific Content (Inspired by "The Tangled Web"):
 
-        Problem:   Nowadays we're writing some JS.  How should our JS generally look?
-        Solution:   Have styles, protocols, we all know.
-        Preamble:
-          I anticipate migrating/editing this thread to an appropriate location within the LeastAuthoritarians or LeastAuthority.com repositories once I receive a consensed-upon indication of where the right location for it is.  (and/or combining it with extant protocols)
+JS, processing follows a <script>-block-by-block processing model in which each block undergoes:
 
-        My proposal for a good resting place is:
+Parsing, _named_ function resolution, and execution.
+Interestingly _variable_ registration occurs _during_ execution.
 
-        "https://github.com/LeastAuthority/leastauthority.com/wiki/styleguides/js"
+The upshot is that, depending on how you refer to a function, it may or-may-not be defined at execution time:
 
+<html>
+   <script>
+      f();
+      var f = function () {alert("executed");};
+   </script>
+</html>
 
-+1
- 
+This --^ gives a: "TypeError: f is not a function"  (Python-like [NameError in Python])
 
-        I propose that it is place within "LeastAuthority.com" vice "LeastAuthoritarians" for 2 reasons:
+<html>
+   <script>
+      var f = function () {alert("executed");};
+      f();
+   </script>
+</html>
 
-        (1) leastauthority.com is (more) public
-        (2) it's more specific, therefore we can have generalizations/variants for other projects within LeastAuthoritarians that take the form:  "The style for the JS in this project is LeastAuthority.com-style +/- these points."
+No error -^. (Python-like)
 
+<html>
+   <script>
+      f();
+      function f () {alert("executed");};
+   </script>
+</html>
 
-+1
- 
-
-        Some Specific Content (Inspired by "The Tangled Web"):
-
-        JS, processing follows a <script>-block-by-block processing model in which each block undergoes:
-
-        Parsing, _named_ function resolution, and execution.
-
-        Interestingly _variable_ registration occurs _during_ execution.
-
-        The upshot is that, depending on how you refer to a function, it may or-may-not be defined at execution time:
-
-        <html>
-          <script>
-            f();
-            var f = function () {alert("executed");};
-          </script>
-        </html>
-
-        This --^ gives a: "TypeError: f is not a function"  (Python-like [NameError in Python])
-
-        <html>
-          <script>
-            var f = function () {alert("executed");};
-            f();
-          </script>
-        </html>
-
-        No error -^. (Python-like)
-
-        <html>
-          <script>
-            f();
-            function f () {alert("executed");};
-          </script>
-        </html>
-
-        No error --^  (against Python-derived expectations)
+No error --^  (against Python-derived expectations)
 
 
-        So what's the right policy in this case?   My first impulse the following:
+So what's the right policy in this case?   My first impulse the following:
 
-        All functions are anonymous and assigned to a variable, in the "var myFunction = function () {};" style because this constrains the code to (A) enforces "definition-before-execution" within a block which seems more readable to me.; (B) matches Python-style which is a nice traditional reference frame.
+   All functions are anonymous and assigned to a variable, in the "var myFunction = function () {};" style because this constrains the code to (A) enforces "definition-before-execution" within a block which seems more readable to me.; (B) matches Python-style which is a nice traditional reference frame.
 
 
 +1 - I prefer that convention also, for similar reasons.  It doesn't actually allow us to *ignore* the other behavior since third party code might use it, but instead of knowing the ins-and-outs completely we can have an "unresolved" place-holder in our brains that says "function-foo statements are weird somehow so if I ever see one I may need to look up the specifics".
@@ -80,10 +55,11 @@ alert(&quot;Hi there");
 
 -but in an html file I give it 50/50 odds that this is *not* a syntax error:
 
-<html>
-<script>
-alert(&quot;Hi there");
-</script>
-</html>
-
+An example::
+ <html>
+    <script>
+    alert(&quot;Hi there");
+    </script>
+ </html>
+end
 (Also I'm pretty sure it depends on browser and version.)
