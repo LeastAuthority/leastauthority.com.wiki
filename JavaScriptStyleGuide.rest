@@ -56,6 +56,16 @@ All functions are anonymous functions assigned to named variables e.g:
 var foo = function (argexample) {... body ...};
 ```
 
+Daira disagrees and prefers:
+```javascript
+function foo(argexample) {... body ...};
+```
+because:
+* the function will then be named correctly in error messages;
+* it is preferable for function bindings to be immutable by default (so that occasional use of ``var foo = function() {...}`` stands out as a function-valued mutable variable, which is quite rare);
+* the lack of an error in the last example due to hoisting, is mostly harmless. A recommendation to avoid relying on hoisting would be fine, but is independent of the preferred form of a function definition.
+
+
 JavaScript Location
 ===================
 
