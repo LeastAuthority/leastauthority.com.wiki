@@ -1,3 +1,0 @@
-The tool used to deploy infrastructure servers is:  leastauthority.com/deploy_infrastructure_server.py
-
-At this time the current version is on branch:  "new-site"
