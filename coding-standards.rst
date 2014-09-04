@@ -53,7 +53,7 @@ If Twisted cannot be a dependency:
     - Never use python string manipulation to compute or change details of directory hierarchy or extension, always rely on ``os.path.join`` and ``os.path.splitext`` to maintain hierarchy and extensions.
     - When synthesizing or parsing path components with string operations, always operate on a single "component" rather than a path which spans hierarchy.
 
-        + **eg:** instead of:
+        + **eg:**
 
             * instead of: ``logpath = '%s/%s-%s.log' % (logdir, componentname, timestamp)``
             * use: ``logpath = os.path.join(logdir, '%s-%s.log' % (componentname, timestamp))``
@@ -73,4 +73,5 @@ Eschew ``shell=True`` in calls to ``subprocess`` APIs.  This is a security hazar
 Shell Escaping
 ~~~~~~~~~~~~~~
 
-If there are any other cases where shell escaping is used, this is almost certainly a cause for concern for security and correctness.
+If there are any other cases where shell escaping is used, this is almost certainly a cause for concern for security and correctness.  Looking for the ``pipes`` module which has ``shell_quote``.
+
