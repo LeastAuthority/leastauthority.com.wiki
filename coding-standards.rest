@@ -88,3 +88,11 @@ OR
   $(REPO_NAME)_work_dir
 
 depending on which component it refers to.
+
+We'll always derive the $(REPO_NAME)_git_dir from the $(REPO_NAME)_work_dir, perhaps like this:
+
+```Python
+from twisted.python.filepath import FilePath
+$(REPO_NAME)_work_dir = FilePath( $(DIRECTORY_NAME_STRING) )
+$(REPO_NAME)_git_dir = $(REPO_NAME)_work_dir.child('.git')
+```
