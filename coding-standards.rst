@@ -57,6 +57,7 @@ If Twisted cannot be a dependency:
 
             * instead of: ``logpath = '%s/%s-%s.log' % (logdir, componentname, timestamp)``
             * use: ``logpath = os.path.join(logdir, '%s-%s.log' % (componentname, timestamp))``
+            * In both of these examples, how do you know neither ``componentname`` nor ``timestamp`` contain a path separator?  (-It requires more context than these snippets and is a burden for code readers.)
 
     - **Rationale:** String manipulation for hierarchy manipulation is redundant with ``os.path`` and very likely to have bugs which ``os.path`` does not.
     - **Rationale:** The intent is clearer when reading code.  eg: ``os.path.join(a, b)`` vs ``'/'.join([a, b])`` etc...
