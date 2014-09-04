@@ -76,3 +76,15 @@ Shell Escaping
 
 If there are any other cases where shell escaping is used, this is almost certainly a cause for concern for security and correctness.  Looking for the ``pipes`` module which has ``shell_quote``.
 
+Git Variable Names
+~~~~~~~~~~~~~~~~~~
+
+If we have a variable which refers to part of a git repository it shall have the following form:
+
+  $(REPO_NAME)_git_dir
+
+OR
+
+  $(REPO_NAME)_work_dir
+
+depending on which component it refers to.
