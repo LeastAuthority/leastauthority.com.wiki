@@ -81,18 +81,18 @@ Git Variable Names
 
 If we have a variable which refers to part of a git repository it shall have the following form:
 
-  $(REPO_NAME)_git_dir
+  $(REPO_NAME)_repo_gitdir
 
 OR
 
-  $(REPO_NAME)_work_dir
+  $(REPO_NAME)_repo_workdir
 
 depending on which component it refers to.
 
-We'll always derive the $(REPO_NAME)_git_dir from the $(REPO_NAME)_work_dir, perhaps like this:
+We'll always derive the $(REPO_NAME)_repo_gitdir from the $(REPO_NAME)_repo_workdir, perhaps like this:
 
 ```Python
 from twisted.python.filepath import FilePath
-$(REPO_NAME)_work_dir = FilePath( $(DIRECTORY_NAME_STRING) )
-$(REPO_NAME)_git_dir = $(REPO_NAME)_work_dir.child('.git')
+$(REPO_NAME)_repo_workdir = FilePath( $(DIRECTORY_NAME_STRING) )
+$(REPO_NAME)_repo_gitdir = $(REPO_NAME)_repo_workdir.child('.git')
 ```
