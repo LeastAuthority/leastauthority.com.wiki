@@ -1,6 +1,6 @@
 Zooko's current GPG public key (on the temporary rescue-partition of his Chromebook Pixel, which is named "sparkn")::
 
-`
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1
 
@@ -68,4 +68,4 @@ OyUQ35Pm4EkF0uTln1tbXW7XmzbdV92oiZItNseg/0NSozqd6WMBdO28143uUxpq
 JrMag16fKv6+HBBldRoKLeYNoc1gmKPuODjBSnqHVuy7
 =rXrO
 -----END PGP PUBLIC KEY BLOCK-----
-`
+```
