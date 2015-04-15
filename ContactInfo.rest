@@ -49,6 +49,7 @@ Zooko
 * **Personal Email:** zookog@gmail.com 
 * **IRC:** zooko on irc.freenode.net, zooko on irc.oftc.net
 * **XMPP:** ``zooko5@jabber.calyxinstitute.org``
+
   * **OTR Fingerprint:** ``6BF2B974 56B57682 CE11C86D D3B26852 A8E63569``
 * **github**: `zookoatleastauthoritycom` and `zooko`
 * **SSH PubKey**::
