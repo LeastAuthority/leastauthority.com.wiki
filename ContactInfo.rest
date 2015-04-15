@@ -45,10 +45,11 @@ Zooko
 
 * **Personal Email:** zookog@gmail.com 
 * **IRC:** zooko on irc.freenode.net, zooko on irc.oftc.net
-* **XMPP:** zooko4@jabber.calyxinstitute.org
-  * **OTR Fingerprint:** `7B2B0BFE D3E9A123 2059FEF2 28A4655F F3F367BF`
+* **XMPP:** ``zooko5@jabber.calyxinstitute.org``
+  * **OTR Fingerprint:** ``6BF2B974 56B57682 CE11C86D D3B26852 A8E63569``
 * **github**: `zookoatleastauthoritycom` and `zooko`
 * **SSH PubKey**::
 
    ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDMf6BptIT+ZzY8IYXu71k6NYLvtqw4qpwAjlAJTLTzsUxH5BHEXHhT/LGBeYmIfSz6auPEYcm6WRnPwG3S/YdmR9lv40Jq9ik+rnNUfdg6McuZFv3iH5O2BF5q4aoEZsi5jV33YpEo7fP6XurezVgby6lQ+XECkbAFfSTAho96t7K1XYmKsyK3hgrXWRnLwGLK9eSfHJr6U6gTSp6g8ZBWr91IbypfGWoUl0kZgoiuxmtXP6u7fWc/NgjAfjRFUTbCnaHHiHIsFZXiw59Q/gq/yccSHQE3Q4P9yLI3moSMS9Hq7IeKpgII1aaEg4pkgjYN3Nox8MCA57zC1rL0gWQP zooko@spark
    ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDDHcY0ieCqjPJF3T3fLuGCXAdAOUncSnKSlaIOLstXdnltPgUyxfq03UuqVqsCOa1hJukCx3M/lSKb83hxhCFnILaf1BPbA+pd8OWkoVHvhcmJMcm8ZInWX8MX5LGa3sWF8unokb5hYJclnXYhuOE2Xo4bHx2Ud4wNOhNb9cwlBU+tAdtAYZyDRSG7I0fp2EaxnZiS20Cj+F2SeCPeKbTW6IHH4mBrKTN+69TP9XnYeFi0GUw0TwIBoL2MxLNb0NaD3Mkzw7kHOL5bBGAjkY5/ozLBDq8ebdBPPJ7G78dIpfLYSpFGtwtYA3Xrkhfkx78Nbgay+YpdRMoxl9TZ3zN7 zooko@spark
+
