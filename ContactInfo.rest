@@ -9,6 +9,7 @@ Zooko
 * **Other Human Names / Preferences:** Zooko Wilcox-O'Hearn
 * **Roles:** founder, CEO, hacker, customer support representative
 * **Google/Least Authority Email:** zooko@LeastAuthority.com
+
   * **GPG PubKey**::
 
     -----BEGIN PGP PUBLIC KEY BLOCK-----
