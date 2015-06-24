@@ -14,36 +14,36 @@ Zooko
   * **GPG Fingerprint:** `0E4F C9F5 C8C9 1621 2506  CD72 15B5 A83B 033A BE57`
   * **GPG Pubkey**::
 
-    -----BEGIN PGP PUBLIC KEY BLOCK-----
-    Version: GnuPG v1
-    
-    mQENBFWK9yoBCADztksCVwFxx54frtWC5WUmXKxy9pINLJPwWlFuo+kQDsITR2qP
-    UWBmeN/WweAHtAyPOgH9R/K1dKMNjrq8T9ytimqim9dPuTR0ne2URufHCPpkgl+x
-    JIGu9xjUts+ZuL8In6kLLTEdCdbxWpbIcwz/8cxYoR2/Z9DpENqmclyOr6I24E32
-    PvBbbmDcKz329tWLlBftVUHvFmammlaIXD223SRPmjxJXCyGYx25nGijFWi8crYk
-    Y4JqqIwzzhaprit2LNoYgEQRwOvb4Trk1ozAaWjvC5m6vdk0aO/OL/rfqoB+8jhX
-    nej0lDGZqfqEnum4gSMn3TX7IyHTSW0WYKCpABEBAAG0IFpvb2tvIDx6b29rb0BM
-    ZWFzdEF1dGhvcml0eS5jb20+iQE+BBMBAgAoBQJVivcqAhsDBQkHhM4ABgsJCAcD
-    AgYVCAIJCgsEFgIDAQIeAQIXgAAKCRAVtag7Azq+VwijCACFyDQxjX32uOU/wbAq
-    kBIpZCghjcIyEvublO0G5VbIkmI22RLpLFB6/bS/CzEu2Iq58futKAs5LUhXHq+e
-    FcuZBZFOHEK69LK3q2y91orVDKBRwcs6+50zn+S94dMW21UloArwaUvrn9HJKWL+
-    JQZ7kwxssL+LTHsaI3qfKuy2dc+eZVg44sUtRbnw0rxEjZm8iHUCoPoyiWrUKTxB
-    iY+JHNFjDqqfwOjuz4tfC45mSpRM2/RjVvlNbBOfSB+m1JfzzpA8zXjAvngSzD1Q
-    G89AEtEm4hA3yrLTvziD0HBBV4VHOwEJ1t+CciEiFnxR/M301Bjd9JQN5e+sBjjH
-    RaF1uQENBFWK9yoBCAC8eegr5GiccvbFtRPtP5mJYQVZjDc2Lk3bJsf4IPJnuoOX
-    24r9f2E82LXcvcrdjecLpYY3oscjdCeX/qgmMZZv4TqVCKt6xEiQ1kVeit0BDou1
-    RI/USZeEAdxI3TgzIIZD9r/A+/ibfcCkH6zWlItSasPmM8PGstDgFbjw7bA/Rj2P
-    rqN5HDzT1BWQc0Jdta4J8hHeswufA4ZH0g5CKIyOWYOswu+ymJ2/RvqXlVS/uja9
-    v8B8ugTM+KPOVnsTLEMZ9El7XI3nckTeN65IK1H7+8JGfJL4YLmLlpmP756yZIKr
-    cvOImxqo99ZGqOuXzN0wzjvcuxb+hXzxRRTGFy9NABEBAAGJASUEGAECAA8FAlWK
-    9yoCGwwFCQeEzgAACgkQFbWoOwM6vldKfAf5AbopDy4PZ6G/gllGlnZRwM3n6Rl6
-    EtNXHQ8vKYnHUJj1XFR05grx2fypw1l61r/CQHi5NbISmInkXHlOEleaZ46Ndo0Z
-    q/M+abffaootLCSPCNbB2qE84Zsli9/p3rAtU5jH0PvTNfnceVudqSGR75Vtqs67
-    PB2/yaIp8cHsAV7h0qP9jXwJu1bAaPGxxi0PR7yN3xor1d7YTLpTSMVSJ0OHfjXn
-    uVvpfWdC3UeNPtaOwG2WucMSqMVG4O5wyctC3FhVJDacOWzdAh3Xs6SvemPpobSP
-    QZfRaoYhMfGWeMSB6gv5M0W2rDAeKftfAPYp6JsUH4sYpBdJ7GWNB7Xwkw==
-    =hT0a
-    -----END PGP PUBLIC KEY BLOCK-----
+     -----BEGIN PGP PUBLIC KEY BLOCK-----
+     Version: GnuPG v1
+     
+     mQENBFWK9yoBCADztksCVwFxx54frtWC5WUmXKxy9pINLJPwWlFuo+kQDsITR2qP
+     UWBmeN/WweAHtAyPOgH9R/K1dKMNjrq8T9ytimqim9dPuTR0ne2URufHCPpkgl+x
+     JIGu9xjUts+ZuL8In6kLLTEdCdbxWpbIcwz/8cxYoR2/Z9DpENqmclyOr6I24E32
+     PvBbbmDcKz329tWLlBftVUHvFmammlaIXD223SRPmjxJXCyGYx25nGijFWi8crYk
+     Y4JqqIwzzhaprit2LNoYgEQRwOvb4Trk1ozAaWjvC5m6vdk0aO/OL/rfqoB+8jhX
+     nej0lDGZqfqEnum4gSMn3TX7IyHTSW0WYKCpABEBAAG0IFpvb2tvIDx6b29rb0BM
+     ZWFzdEF1dGhvcml0eS5jb20+iQE+BBMBAgAoBQJVivcqAhsDBQkHhM4ABgsJCAcD
+     AgYVCAIJCgsEFgIDAQIeAQIXgAAKCRAVtag7Azq+VwijCACFyDQxjX32uOU/wbAq
+     kBIpZCghjcIyEvublO0G5VbIkmI22RLpLFB6/bS/CzEu2Iq58futKAs5LUhXHq+e
+     FcuZBZFOHEK69LK3q2y91orVDKBRwcs6+50zn+S94dMW21UloArwaUvrn9HJKWL+
+     JQZ7kwxssL+LTHsaI3qfKuy2dc+eZVg44sUtRbnw0rxEjZm8iHUCoPoyiWrUKTxB
+     iY+JHNFjDqqfwOjuz4tfC45mSpRM2/RjVvlNbBOfSB+m1JfzzpA8zXjAvngSzD1Q
+     G89AEtEm4hA3yrLTvziD0HBBV4VHOwEJ1t+CciEiFnxR/M301Bjd9JQN5e+sBjjH
+     RaF1uQENBFWK9yoBCAC8eegr5GiccvbFtRPtP5mJYQVZjDc2Lk3bJsf4IPJnuoOX
+     24r9f2E82LXcvcrdjecLpYY3oscjdCeX/qgmMZZv4TqVCKt6xEiQ1kVeit0BDou1
+     RI/USZeEAdxI3TgzIIZD9r/A+/ibfcCkH6zWlItSasPmM8PGstDgFbjw7bA/Rj2P
+     rqN5HDzT1BWQc0Jdta4J8hHeswufA4ZH0g5CKIyOWYOswu+ymJ2/RvqXlVS/uja9
+     v8B8ugTM+KPOVnsTLEMZ9El7XI3nckTeN65IK1H7+8JGfJL4YLmLlpmP756yZIKr
+     cvOImxqo99ZGqOuXzN0wzjvcuxb+hXzxRRTGFy9NABEBAAGJASUEGAECAA8FAlWK
+     9yoCGwwFCQeEzgAACgkQFbWoOwM6vldKfAf5AbopDy4PZ6G/gllGlnZRwM3n6Rl6
+     EtNXHQ8vKYnHUJj1XFR05grx2fypw1l61r/CQHi5NbISmInkXHlOEleaZ46Ndo0Z
+     q/M+abffaootLCSPCNbB2qE84Zsli9/p3rAtU5jH0PvTNfnceVudqSGR75Vtqs67
+     PB2/yaIp8cHsAV7h0qP9jXwJu1bAaPGxxi0PR7yN3xor1d7YTLpTSMVSJ0OHfjXn
+     uVvpfWdC3UeNPtaOwG2WucMSqMVG4O5wyctC3FhVJDacOWzdAh3Xs6SvemPpobSP
+     QZfRaoYhMfGWeMSB6gv5M0W2rDAeKftfAPYp6JsUH4sYpBdJ7GWNB7Xwkw==
+     =hT0a
+     -----END PGP PUBLIC KEY BLOCK-----
 
 * **Personal Email:** zookog@gmail.com 
 * **IRC:** zooko on irc.freenode.net, zooko on irc.oftc.net
