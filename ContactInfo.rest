@@ -6,9 +6,9 @@ Contact Info
 Zooko
 -----
 
-* **Other Human Names / Preferences:** Zooko Wilcox-O'Hearn
+* **Other Human Names / Preferences:** Zooko Wilcox
 * **Roles:** founder, CEO, hacker, customer support representative
-* **Email and Google App Id:** zooko@LeastAuthority.com
+* **Email and Google App Id:** zooko@LeastAuthority.com, zooko@z.cash
 
   * **GPG Id:** `033ABE57`
   * **GPG Fingerprint:** `0E4F C9F5 C8C9 1621 2506  CD72 15B5 A83B 033A BE57`
@@ -50,7 +50,8 @@ Zooko
 * **XMPP:** ``zooko5@jabber.calyxinstitute.org``
 
   * **OTR Fingerprint:** ``6BF2B974 56B57682 CE11C86D D3B26852 A8E63569``
-* **github**: `zookoatleastauthoritycom` and `zooko`
+* **Signal identity**: 05 2d 72 2e 85 8f ba 7c a6 9c 64 9a 6f 09 d7 f1 c8 15 ea 8f 01 f9 47 c3 3f c1 33 3e 68 31 79 27 1e
+* **github**: `zookoatleastauthoritycom`, `zookozcash`, and `zooko`
 * **SSH PubKey**::
 
    ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDDHcY0ieCqjPJF3T3fLuGCXAdAOUncSnKSlaIOLstXdnltPgUyxfq03UuqVqsCOa1hJukCx3M/lSKb83hxhCFnILaf1BPbA+pd8OWkoVHvhcmJMcm8ZInWX8MX5LGa3sWF8unokb5hYJclnXYhuOE2Xo4bHx2Ud4wNOhNb9cwlBU+tAdtAYZyDRSG7I0fp2EaxnZiS20Cj+F2SeCPeKbTW6IHH4mBrKTN+69TP9XnYeFi0GUw0TwIBoL2MxLNb0NaD3Mkzw7kHOL5bBGAjkY5/ozLBDq8ebdBPPJ7G78dIpfLYSpFGtwtYA3Xrkhfkx78Nbgay+YpdRMoxl9TZ3zN7 zooko@spark
