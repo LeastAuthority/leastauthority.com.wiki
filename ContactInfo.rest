@@ -51,6 +51,9 @@ Zooko
 
   * **OTR Fingerprint:** ``6BF2B974 56B57682 CE11C86D D3B26852 A8E63569``
 * **Signal identity**: 05 2d 72 2e 85 8f ba 7c a6 9c 64 9a 6f 09 d7 f1 c8 15 ea 8f 01 f9 47 c3 3f c1 33 3e 68 31 79 27 1e
+
+*note* Signal identity is likely to change 2016-07-02 or so.
+
 * **github**: `zookoatleastauthoritycom`, `zookozcash`, and `zooko`
 * **SSH PubKey**::
 
