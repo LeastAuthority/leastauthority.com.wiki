@@ -101,7 +101,7 @@ Liz
   * **GPG Id:** `3791BB57`
   * **GPG Fingerprint:** `8457 130A F695 FAA5 D82D  8D1E 7B6D FC96 3791 BB`
   * **GPG Pubkey**::
-
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Comment: GPGTools - https://gpgtools.org
 
@@ -154,5 +154,6 @@ yG9KIH0bSLRfOL2yMH0w5L4HgvK2bQdlrMGK6rAqRf28LBoS/xpAsORWfC7OdCve
 Z41MPMY51dcZdbPqYdTdWkk=
 =5iBF
 -----END PGP PUBLIC KEY BLOCK-----
+```
 
 * **github**: `liz315`
